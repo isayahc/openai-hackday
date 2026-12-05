@@ -1059,7 +1059,8 @@
               "irrigation-column-1",
               "irrigation-column-2",
               "irrigation-column-3"
-            ]
+            ],
+            "evaluation_ref": "water_budget"
           },
           "protection": {
             "name": "Wind and sand protection",
@@ -1139,7 +1140,8 @@
               "bed-3-1-medium",
               "bed-3-2",
               "bed-3-2-medium"
-            ]
+            ],
+            "evaluation_ref": "water_budget"
           },
           "nursery": {
             "name": "Protected nursery",
@@ -1531,6 +1533,17 @@
           "scene_asset_encoding": "linear RGB",
           "required_viewer": "OpenIndustries PR #155 (merged)",
           "required_native_contract": "FormaRust PR #45"
+        },
+        "evaluations": {
+          "water_budget": {
+            "status": "synthetic-planning-calculation",
+            "inputs": "water-loop/scenarios.json",
+            "results": "water-loop/results.json",
+            "native_network": "water-loop/network.json",
+            "documentation": "water-loop/README.md",
+            "calculator": "../../../tools/water_budget.py",
+            "scope": "Daily storage, overflow, requested and conditional nominal delivery, and unmet net irrigation demand. Not a hydraulic solve, soil model, crop growth model, or physical trial."
+          }
         }
       }
     },

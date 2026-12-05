@@ -4,7 +4,7 @@ Explore a place. Understand its constraints. Use Forma to design systems that he
 
 An OpenAI Hackday project at NYU connecting location-based research with the design of physical spaces. The main interface is a globe. Each case study opens into a Forma environment where users can inspect, develop, and compare systems suited to local conditions.
 
-**Status:** The first [Forma space](spaces/faux-cap/v1/README.md) is authored and validated: native CAD, a Rust scene, and attached space/system semantics. The broader globe workflow and performance simulations remain planned.
+**Status:** The first [Forma space](spaces/faux-cap/v1/README.md) is authored and validated: native CAD, a Rust scene, and attached space/system semantics. A [water-loop planning evaluation](spaces/faux-cap/v1/water-loop/README.md) now combines native Forma network checks with a project-owned daily water budget. The globe interface, hydraulic delivery, crop growth, and wind-protection simulations remain planned.
 
 ## Table of contents
 
@@ -18,6 +18,7 @@ An OpenAI Hackday project at NYU connecting location-based research with the des
 - [Beyond the first case study](#beyond-the-first-case-study)
 - [Sources](#sources)
 - [Climate research](docs/case-study/README.md)
+- [Water-loop calculations and evidence](spaces/faux-cap/v1/water-loop/README.md)
 - [Forma space v1, semantics, and preview](spaces/faux-cap/v1/README.md)
 
 ## Installation

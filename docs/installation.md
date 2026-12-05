@@ -186,3 +186,7 @@ The supplied declarations are under `spaces/faux-cap/v1/declarations/`. New gene
 | Scene already exists | Connect to the loaded scene; after restarting, use `open_saved` for persisted state. |
 | Asset missing or integrity failure | Restore the complete committed workspace; do not patch manifest hashes to conceal changed files. |
 | Generate asset reports a dependency/version error | Complete the optional pinned authoring setup; the minimal viewer setup does not install CAD dependencies. |
+
+## Water-budget evaluation
+
+The [water-loop guide](../spaces/faux-cap/v1/water-loop/README.md#run-it) provides an independent analysis environment and commands for regenerating the calculation, running tests, and plotting the evidence.

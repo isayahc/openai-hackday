@@ -1,0 +1,44 @@
+{
+  "required_paths": [
+    {
+      "source_id": "water-tank",
+      "target_id": "bed-1-1",
+      "outlet_kind": "product"
+    },
+    {
+      "source_id": "water-tank",
+      "target_id": "bed-1-2",
+      "outlet_kind": "product"
+    },
+    {
+      "source_id": "water-tank",
+      "target_id": "bed-2-1",
+      "outlet_kind": "product"
+    },
+    {
+      "source_id": "water-tank",
+      "target_id": "bed-2-2",
+      "outlet_kind": "product"
+    },
+    {
+      "source_id": "water-tank",
+      "target_id": "bed-3-1",
+      "outlet_kind": "product"
+    },
+    {
+      "source_id": "water-tank",
+      "target_id": "bed-3-2",
+      "outlet_kind": "product"
+    }
+  ],
+  "expected_flow_rates_ul_min": {
+    "tank-feed-route": 1800000,
+    "delivery-1-1": 300000,
+    "delivery-1-2": 300000,
+    "delivery-2-1": 300000,
+    "delivery-2-2": 300000,
+    "delivery-3-1": 300000,
+    "delivery-3-2": 300000
+  },
+  "expected_channel_count": 7
+}

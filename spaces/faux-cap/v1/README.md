@@ -90,3 +90,7 @@ Next: resolve the water source and rainfall series; design the collection fittin
 ## Color preview update
 
 The preview uses OpenIndustries main commit `0ce1e31` (merged PR #155) and FormaRust PR #45 commit `981f7fa`. The native service must support `assets[].color_rgb`. Colors are stored in the scene as linear RGB, with an sRGB hex palette in the semantic appearance record. Soil is brown, beds and windbreaks are timber-toned, the water tank is blue, the catchment shelter is ochre, and the nursery is green. These are illustrative appearance choices, not verified material specifications. Geometry and placement are unchanged.
+
+## Water-loop evaluation
+
+See [water-loop evidence](water-loop/README.md) for six declarative scenarios, native Forma network validation, and a daily water-budget calculation linked to this scene. The static geometry is unchanged. Water availability and delivery are conditional calculations; physical hydraulic performance, crop growth, and wind protection are not demonstrated.
