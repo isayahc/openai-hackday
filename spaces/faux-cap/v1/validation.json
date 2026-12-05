@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "native_cad_assets": 10,
+  "instances": 33,
+  "planning_regions": 3,
+  "semantic_systems": 5,
+  "checks": [
+    "Native STEP solids valid and positive-volume during authoring",
+    "All pinned artifact hashes verified by OpenForma inspect_version",
+    "All system/component/source/connection references resolve",
+    "FormaRust native schema validation and semantic round-trip",
+    "Registered STL artifact HTTP reads succeeded for all ten pinned asset versions",
+    "Existing OI viewer connected to Rust revision 0 and rendered the scene; preview visually inspected"
+  ],
+  "limitations": [
+    "No hydraulics, structural, airflow or crop simulation"
+  ],
+  "versions": {
+    "openforma_commit": "803b17c44053a99907ff77872208942d2ad5bbc4",
+    "formarust_commit": "76853b609bf5dbde7425d4a055f84cfc3e32b6b6",
+    "formacad": "0.2.5"
+  }
+}

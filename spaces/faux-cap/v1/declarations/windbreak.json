@@ -1,0 +1,257 @@
+{
+  "schema_id": "forma.solid-asset/1",
+  "operations": [
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 3000,
+        "y_mm": 80,
+        "z_mm": 100
+      },
+      "center": {
+        "x_mm": 0,
+        "y_mm": 0,
+        "z_mm": 300
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 100,
+        "z_mm": 2000
+      },
+      "center": {
+        "x_mm": -1450,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 100,
+        "z_mm": 2000
+      },
+      "center": {
+        "x_mm": 1450,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 3000,
+        "y_mm": 80,
+        "z_mm": 100
+      },
+      "center": {
+        "x_mm": 0,
+        "y_mm": 0,
+        "z_mm": 1700
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": -1300,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": -1100,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": -900,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": -700,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": -500,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": -300,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": -100,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": 100,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": 300,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": 500,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": 700,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": 900,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": 1100,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 50,
+        "z_mm": 1800
+      },
+      "center": {
+        "x_mm": 1300,
+        "y_mm": 0,
+        "z_mm": 1000
+      }
+    }
+  ]
+}

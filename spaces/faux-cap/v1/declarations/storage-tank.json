@@ -1,0 +1,33 @@
+{
+  "schema_id": "forma.solid-asset/1",
+  "operations": [
+    {
+      "shape": "cylinder",
+      "operation": "add",
+      "size": {
+        "x_mm": 1500,
+        "y_mm": 1500,
+        "z_mm": 1650
+      },
+      "center": {
+        "x_mm": 0,
+        "y_mm": 0,
+        "z_mm": 825
+      }
+    },
+    {
+      "shape": "cylinder",
+      "operation": "cut",
+      "size": {
+        "x_mm": 1460,
+        "y_mm": 1460,
+        "z_mm": 1600
+      },
+      "center": {
+        "x_mm": 0,
+        "y_mm": 0,
+        "z_mm": 825
+      }
+    }
+  ]
+}

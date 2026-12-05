@@ -1,0 +1,19 @@
+{
+  "schema_id": "forma.solid-asset/1",
+  "operations": [
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 10000,
+        "y_mm": 40,
+        "z_mm": 40
+      },
+      "center": {
+        "x_mm": 0,
+        "y_mm": 0,
+        "z_mm": 20
+      }
+    }
+  ]
+}

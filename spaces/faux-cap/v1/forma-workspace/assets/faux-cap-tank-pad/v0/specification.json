@@ -1,0 +1,20 @@
+{
+  "operations": [
+    {
+      "axis_labels": false,
+      "center": {
+        "x_mm": 0.0,
+        "y_mm": 0.0,
+        "z_mm": 100.0
+      },
+      "operation": "add",
+      "shape": "box",
+      "size": {
+        "x_mm": 2000.0,
+        "y_mm": 2000.0,
+        "z_mm": 200.0
+      }
+    }
+  ],
+  "schema_id": "forma.solid-asset/1"
+}

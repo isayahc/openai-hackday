@@ -1,0 +1,89 @@
+{
+  "schema_id": "forma.solid-asset/1",
+  "operations": [
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 3000,
+        "y_mm": 2200,
+        "z_mm": 50
+      },
+      "center": {
+        "x_mm": 0,
+        "y_mm": 0,
+        "z_mm": 2225
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 100,
+        "z_mm": 2200
+      },
+      "center": {
+        "x_mm": -1400,
+        "y_mm": -1000,
+        "z_mm": 1100
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 100,
+        "z_mm": 2200
+      },
+      "center": {
+        "x_mm": -1400,
+        "y_mm": 1000,
+        "z_mm": 1100
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 100,
+        "z_mm": 2200
+      },
+      "center": {
+        "x_mm": 1400,
+        "y_mm": -1000,
+        "z_mm": 1100
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 100,
+        "y_mm": 100,
+        "z_mm": 2200
+      },
+      "center": {
+        "x_mm": 1400,
+        "y_mm": 1000,
+        "z_mm": 1100
+      }
+    },
+    {
+      "shape": "box",
+      "operation": "add",
+      "size": {
+        "x_mm": 3000,
+        "y_mm": 2200,
+        "z_mm": 80
+      },
+      "center": {
+        "x_mm": 0,
+        "y_mm": 0,
+        "z_mm": 840
+      }
+    }
+  ]
+}

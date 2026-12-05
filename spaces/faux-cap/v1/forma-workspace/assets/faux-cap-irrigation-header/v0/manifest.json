@@ -1,0 +1,106 @@
+{
+  "asset": {
+    "asset_id": "faux-cap-irrigation-header",
+    "version": 0
+  },
+  "base": null,
+  "coordinates": {
+    "handedness": "right",
+    "units": "mm",
+    "up_axis": "Z"
+  },
+  "diagnostics": [
+    "Native STEP geometry validated; no physical execution or structural-load verification is implied."
+  ],
+  "files": [
+    {
+      "bytes": 334,
+      "path": "specification.json",
+      "sha256": "97a9a33146224552d484d0328a1c207ef2c9fcd4af87d7296d9152072a6d40fc"
+    },
+    {
+      "bytes": 2040,
+      "path": "model.py",
+      "sha256": "06c700961142b5cf1d0c7db9a36c47d5986e6d07fa44bdde8082483cbb1966a5"
+    },
+    {
+      "bytes": 15601,
+      "path": "model.step",
+      "sha256": "3f44ab2f17af5095f50b2aa8103497dc2cc31a0948f697e7095321c4c82c9338"
+    },
+    {
+      "bytes": 684,
+      "path": "model.stl",
+      "sha256": "73c74be7d77831a2f815674d5e299deb1c365c3eb0984f58160cf3230ead9d08"
+    },
+    {
+      "bytes": 8931,
+      "path": "model.tree.json",
+      "sha256": "d32440fa5c4bef54a53d0dc7fa283df52c11144e28ea02353ca2e37459903300"
+    }
+  ],
+  "geometry": {
+    "authoritative": "model.step",
+    "bounds_max_xyz_mm": [
+      5000.0,
+      20.0,
+      40.0
+    ],
+    "bounds_min_xyz_mm": [
+      -5000.0,
+      -20.0,
+      0.0
+    ],
+    "dimensions_xyz_mm": [
+      10000.0,
+      40.0,
+      40.0
+    ],
+    "feature_tree": "model.tree.json",
+    "preview": "model.stl",
+    "solid_count": 1,
+    "volume_mm3": 16000000.000000004
+  },
+  "provenance": {
+    "authoring_api": "forma_core.assets.local_authoring.author_solid_asset",
+    "formacad": "0.2.5",
+    "input_kind": "declarative",
+    "openforma": "0.4.5",
+    "request": {
+      "design_status": "concept-design",
+      "purpose": "Schematic distribution header; cross-section not a hydraulic design.",
+      "semantic_context": {
+        "addresses": [
+          "water-scarcity"
+        ],
+        "assumptions": [
+          "2000 L usable storage is a demonstration choice, not a sizing result.",
+          "Pipes depict routes; no hydraulic simulation is claimed."
+        ],
+        "component_ids": [],
+        "id": "water",
+        "metrics": {
+          "catchment_plan_area_m2": 12,
+          "usable_storage_l": 2000
+        },
+        "name": "Water collection, storage and distribution",
+        "purpose": "Buffer available supply and route water to growing beds.",
+        "source_ids": [
+          "androy",
+          "nasa"
+        ],
+        "status": "concept-design",
+        "unknowns": [
+          "Reliable refill source",
+          "Rainfall normal: regional 400 versus gridded approximately 945 mm/year",
+          "Irrigation pressure and flow",
+          "Water quality",
+          "Roof drainage details"
+        ]
+      },
+      "space_id": "faux-cap-growing-space-v1",
+      "system_id": "water"
+    }
+  },
+  "schema_id": "forma.authored-asset/1"
+}

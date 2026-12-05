@@ -1,0 +1,106 @@
+{
+  "asset": {
+    "asset_id": "faux-cap-catchment-shelter",
+    "version": 0
+  },
+  "base": null,
+  "coordinates": {
+    "handedness": "right",
+    "units": "mm",
+    "up_axis": "Z"
+  },
+  "diagnostics": [
+    "Native STEP geometry validated; no physical execution or structural-load verification is implied."
+  ],
+  "files": [
+    {
+      "bytes": 1462,
+      "path": "specification.json",
+      "sha256": "66f096bd49d52e5c295ab18565700833f40f7dd1076f66c704071ca581587e2b"
+    },
+    {
+      "bytes": 2752,
+      "path": "model.py",
+      "sha256": "67cfaa5eb44503f6e77ebe50d53cc7aa53358891cbf594437522f46332928545"
+    },
+    {
+      "bytes": 73434,
+      "path": "model.step",
+      "sha256": "67a7da92497a96f3121210f588e1020a4541e2ab012602d24d3fbe6747aa537c"
+    },
+    {
+      "bytes": 3884,
+      "path": "model.stl",
+      "sha256": "de528446bcde4d409cc19edecba4225ffbe4cba4e4bfb5b215d2ba74054defc3"
+    },
+    {
+      "bytes": 45908,
+      "path": "model.tree.json",
+      "sha256": "cba7b144eb78e0922dcad2bf5402b9bd7185b51f075efeb35e531b94597493f7"
+    }
+  ],
+  "geometry": {
+    "authoritative": "model.step",
+    "bounds_max_xyz_mm": [
+      2000.0,
+      1500.0,
+      2700.0
+    ],
+    "bounds_min_xyz_mm": [
+      -2000.0,
+      -1500.0,
+      0.0
+    ],
+    "dimensions_xyz_mm": [
+      4000.0,
+      3000.0,
+      2700.0
+    ],
+    "feature_tree": "model.tree.json",
+    "preview": "model.stl",
+    "solid_count": 1,
+    "volume_mm3": 1349760000.0
+  },
+  "provenance": {
+    "authoring_api": "forma_core.assets.local_authoring.author_solid_asset",
+    "formacad": "0.2.5",
+    "input_kind": "declarative",
+    "openforma": "0.4.5",
+    "request": {
+      "design_status": "concept-design",
+      "purpose": "12 m2 roof with support posts; roof slope and drainage fittings pending.",
+      "semantic_context": {
+        "addresses": [
+          "water-scarcity"
+        ],
+        "assumptions": [
+          "2000 L usable storage is a demonstration choice, not a sizing result.",
+          "Pipes depict routes; no hydraulic simulation is claimed."
+        ],
+        "component_ids": [],
+        "id": "water",
+        "metrics": {
+          "catchment_plan_area_m2": 12,
+          "usable_storage_l": 2000
+        },
+        "name": "Water collection, storage and distribution",
+        "purpose": "Buffer available supply and route water to growing beds.",
+        "source_ids": [
+          "androy",
+          "nasa"
+        ],
+        "status": "concept-design",
+        "unknowns": [
+          "Reliable refill source",
+          "Rainfall normal: regional 400 versus gridded approximately 945 mm/year",
+          "Irrigation pressure and flow",
+          "Water quality",
+          "Roof drainage details"
+        ]
+      },
+      "space_id": "faux-cap-growing-space-v1",
+      "system_id": "water"
+    }
+  },
+  "schema_id": "forma.authored-asset/1"
+}

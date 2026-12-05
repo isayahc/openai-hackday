@@ -1,0 +1,1927 @@
+{
+  "nodes": {
+    "root": {
+      "id": "root",
+      "name": "Root",
+      "operation": "seed",
+      "parameters": {},
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": null,
+      "parent_id": null,
+      "tool_refs": [],
+      "depends_on": [],
+      "shape_id": null,
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "sketch-0001": {
+      "id": "sketch-0001",
+      "name": "Solid profile 0",
+      "operation": "create_sketch",
+      "parameters": {
+        "plane": "XY",
+        "origin": [
+          0,
+          0,
+          2600.0
+        ],
+        "segments": [
+          {
+            "type": "line",
+            "start": [
+              -2000.0,
+              -1500.0
+            ],
+            "end": [
+              2000.0,
+              -1500.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              2000.0,
+              -1500.0
+            ],
+            "end": [
+              2000.0,
+              1500.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              2000.0,
+              1500.0
+            ],
+            "end": [
+              -2000.0,
+              1500.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              -2000.0,
+              1500.0
+            ],
+            "end": [
+              -2000.0,
+              -1500.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          }
+        ],
+        "entities": {
+          "line-0001": {
+            "id": "line-0001",
+            "type": "line",
+            "start": [
+              -2000.0,
+              -1500.0
+            ],
+            "end": [
+              2000.0,
+              -1500.0
+            ]
+          },
+          "line-0002": {
+            "id": "line-0002",
+            "type": "line",
+            "start": [
+              2000.0,
+              -1500.0
+            ],
+            "end": [
+              2000.0,
+              1500.0
+            ]
+          },
+          "line-0003": {
+            "id": "line-0003",
+            "type": "line",
+            "start": [
+              2000.0,
+              1500.0
+            ],
+            "end": [
+              -2000.0,
+              1500.0
+            ]
+          },
+          "line-0004": {
+            "id": "line-0004",
+            "type": "line",
+            "start": [
+              -2000.0,
+              1500.0
+            ],
+            "end": [
+              -2000.0,
+              -1500.0
+            ]
+          }
+        },
+        "profile_order": [
+          "line-0001",
+          "line-0002",
+          "line-0003",
+          "line-0004"
+        ],
+        "constraints": []
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": "sketch-0001",
+      "parent_id": null,
+      "tool_refs": [],
+      "depends_on": [],
+      "shape_id": "7766f73f-6c6d-4511-b076-00fb4fd02682",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "feat-0001": {
+      "id": "feat-0001",
+      "name": "Extrude",
+      "operation": "extrude",
+      "parameters": {
+        "sketch_id": "sketch-0001",
+        "distance": 100.0,
+        "both": false
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": "sketch-0001",
+      "parent_id": null,
+      "tool_refs": [],
+      "depends_on": [
+        "sketch-0001"
+      ],
+      "shape_id": "76835479-c255-4e00-b27e-997331763d49",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "sketch-0002": {
+      "id": "sketch-0002",
+      "name": "Solid profile 1",
+      "operation": "create_sketch",
+      "parameters": {
+        "plane": "XY",
+        "origin": [
+          0,
+          0,
+          0.0
+        ],
+        "segments": [
+          {
+            "type": "line",
+            "start": [
+              -1960.0,
+              -1460.0
+            ],
+            "end": [
+              -1840.0,
+              -1460.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              -1840.0,
+              -1460.0
+            ],
+            "end": [
+              -1840.0,
+              -1340.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              -1840.0,
+              -1340.0
+            ],
+            "end": [
+              -1960.0,
+              -1340.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              -1960.0,
+              -1340.0
+            ],
+            "end": [
+              -1960.0,
+              -1460.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          }
+        ],
+        "entities": {
+          "line-0001": {
+            "id": "line-0001",
+            "type": "line",
+            "start": [
+              -1960.0,
+              -1460.0
+            ],
+            "end": [
+              -1840.0,
+              -1460.0
+            ]
+          },
+          "line-0002": {
+            "id": "line-0002",
+            "type": "line",
+            "start": [
+              -1840.0,
+              -1460.0
+            ],
+            "end": [
+              -1840.0,
+              -1340.0
+            ]
+          },
+          "line-0003": {
+            "id": "line-0003",
+            "type": "line",
+            "start": [
+              -1840.0,
+              -1340.0
+            ],
+            "end": [
+              -1960.0,
+              -1340.0
+            ]
+          },
+          "line-0004": {
+            "id": "line-0004",
+            "type": "line",
+            "start": [
+              -1960.0,
+              -1340.0
+            ],
+            "end": [
+              -1960.0,
+              -1460.0
+            ]
+          }
+        },
+        "profile_order": [
+          "line-0001",
+          "line-0002",
+          "line-0003",
+          "line-0004"
+        ],
+        "constraints": []
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": "sketch-0002",
+      "parent_id": null,
+      "tool_refs": [],
+      "depends_on": [],
+      "shape_id": "cfadc21d-ef63-4977-a507-f8b02640a4d6",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "feat-0002": {
+      "id": "feat-0002",
+      "name": "Extrude",
+      "operation": "extrude",
+      "parameters": {
+        "sketch_id": "sketch-0002",
+        "distance": 2600.0,
+        "both": false
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": "sketch-0002",
+      "parent_id": null,
+      "tool_refs": [],
+      "depends_on": [
+        "sketch-0002"
+      ],
+      "shape_id": "a65ef499-42cf-444d-a5b6-02fd0dc846b3",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "feat-0003": {
+      "id": "feat-0003",
+      "name": "Union 1",
+      "operation": "boolean_union",
+      "parameters": {
+        "shape_a_id": "feat-0001",
+        "shape_b_id": "feat-0002"
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": null,
+      "parent_id": "feat-0001",
+      "tool_refs": [
+        "feat-0002"
+      ],
+      "depends_on": [
+        "feat-0001",
+        "feat-0002"
+      ],
+      "shape_id": "d30f35b0-6eab-4f65-930f-1d2d4c512ca1",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "sketch-0003": {
+      "id": "sketch-0003",
+      "name": "Solid profile 2",
+      "operation": "create_sketch",
+      "parameters": {
+        "plane": "XY",
+        "origin": [
+          0,
+          0,
+          0.0
+        ],
+        "segments": [
+          {
+            "type": "line",
+            "start": [
+              -1960.0,
+              1340.0
+            ],
+            "end": [
+              -1840.0,
+              1340.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              -1840.0,
+              1340.0
+            ],
+            "end": [
+              -1840.0,
+              1460.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              -1840.0,
+              1460.0
+            ],
+            "end": [
+              -1960.0,
+              1460.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              -1960.0,
+              1460.0
+            ],
+            "end": [
+              -1960.0,
+              1340.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          }
+        ],
+        "entities": {
+          "line-0001": {
+            "id": "line-0001",
+            "type": "line",
+            "start": [
+              -1960.0,
+              1340.0
+            ],
+            "end": [
+              -1840.0,
+              1340.0
+            ]
+          },
+          "line-0002": {
+            "id": "line-0002",
+            "type": "line",
+            "start": [
+              -1840.0,
+              1340.0
+            ],
+            "end": [
+              -1840.0,
+              1460.0
+            ]
+          },
+          "line-0003": {
+            "id": "line-0003",
+            "type": "line",
+            "start": [
+              -1840.0,
+              1460.0
+            ],
+            "end": [
+              -1960.0,
+              1460.0
+            ]
+          },
+          "line-0004": {
+            "id": "line-0004",
+            "type": "line",
+            "start": [
+              -1960.0,
+              1460.0
+            ],
+            "end": [
+              -1960.0,
+              1340.0
+            ]
+          }
+        },
+        "profile_order": [
+          "line-0001",
+          "line-0002",
+          "line-0003",
+          "line-0004"
+        ],
+        "constraints": []
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": "sketch-0003",
+      "parent_id": null,
+      "tool_refs": [],
+      "depends_on": [],
+      "shape_id": "99b214b3-ab2c-4517-9f8d-85c7123ddc20",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "feat-0004": {
+      "id": "feat-0004",
+      "name": "Extrude",
+      "operation": "extrude",
+      "parameters": {
+        "sketch_id": "sketch-0003",
+        "distance": 2600.0,
+        "both": false
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": "sketch-0003",
+      "parent_id": null,
+      "tool_refs": [],
+      "depends_on": [
+        "sketch-0003"
+      ],
+      "shape_id": "ecf20f71-5ec2-4491-a002-43a23a5b8c0f",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "feat-0005": {
+      "id": "feat-0005",
+      "name": "Union 2",
+      "operation": "boolean_union",
+      "parameters": {
+        "shape_a_id": "feat-0003",
+        "shape_b_id": "feat-0004"
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": null,
+      "parent_id": "feat-0003",
+      "tool_refs": [
+        "feat-0004"
+      ],
+      "depends_on": [
+        "feat-0003",
+        "feat-0004"
+      ],
+      "shape_id": "392679a1-65d1-47ed-8c63-c95d7accd5f8",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "sketch-0004": {
+      "id": "sketch-0004",
+      "name": "Solid profile 3",
+      "operation": "create_sketch",
+      "parameters": {
+        "plane": "XY",
+        "origin": [
+          0,
+          0,
+          0.0
+        ],
+        "segments": [
+          {
+            "type": "line",
+            "start": [
+              1840.0,
+              -1460.0
+            ],
+            "end": [
+              1960.0,
+              -1460.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              1960.0,
+              -1460.0
+            ],
+            "end": [
+              1960.0,
+              -1340.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              1960.0,
+              -1340.0
+            ],
+            "end": [
+              1840.0,
+              -1340.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              1840.0,
+              -1340.0
+            ],
+            "end": [
+              1840.0,
+              -1460.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          }
+        ],
+        "entities": {
+          "line-0001": {
+            "id": "line-0001",
+            "type": "line",
+            "start": [
+              1840.0,
+              -1460.0
+            ],
+            "end": [
+              1960.0,
+              -1460.0
+            ]
+          },
+          "line-0002": {
+            "id": "line-0002",
+            "type": "line",
+            "start": [
+              1960.0,
+              -1460.0
+            ],
+            "end": [
+              1960.0,
+              -1340.0
+            ]
+          },
+          "line-0003": {
+            "id": "line-0003",
+            "type": "line",
+            "start": [
+              1960.0,
+              -1340.0
+            ],
+            "end": [
+              1840.0,
+              -1340.0
+            ]
+          },
+          "line-0004": {
+            "id": "line-0004",
+            "type": "line",
+            "start": [
+              1840.0,
+              -1340.0
+            ],
+            "end": [
+              1840.0,
+              -1460.0
+            ]
+          }
+        },
+        "profile_order": [
+          "line-0001",
+          "line-0002",
+          "line-0003",
+          "line-0004"
+        ],
+        "constraints": []
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": "sketch-0004",
+      "parent_id": null,
+      "tool_refs": [],
+      "depends_on": [],
+      "shape_id": "75889ace-ca8e-404b-841a-c71921624244",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "feat-0006": {
+      "id": "feat-0006",
+      "name": "Extrude",
+      "operation": "extrude",
+      "parameters": {
+        "sketch_id": "sketch-0004",
+        "distance": 2600.0,
+        "both": false
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": "sketch-0004",
+      "parent_id": null,
+      "tool_refs": [],
+      "depends_on": [
+        "sketch-0004"
+      ],
+      "shape_id": "d60072ad-e696-4e8c-8348-0e6c635a8110",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "feat-0007": {
+      "id": "feat-0007",
+      "name": "Union 3",
+      "operation": "boolean_union",
+      "parameters": {
+        "shape_a_id": "feat-0005",
+        "shape_b_id": "feat-0006"
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": null,
+      "parent_id": "feat-0005",
+      "tool_refs": [
+        "feat-0006"
+      ],
+      "depends_on": [
+        "feat-0005",
+        "feat-0006"
+      ],
+      "shape_id": "d50bf50c-b3ff-43cd-bbdb-2a498f9650e6",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "sketch-0005": {
+      "id": "sketch-0005",
+      "name": "Solid profile 4",
+      "operation": "create_sketch",
+      "parameters": {
+        "plane": "XY",
+        "origin": [
+          0,
+          0,
+          0.0
+        ],
+        "segments": [
+          {
+            "type": "line",
+            "start": [
+              1840.0,
+              1340.0
+            ],
+            "end": [
+              1960.0,
+              1340.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              1960.0,
+              1340.0
+            ],
+            "end": [
+              1960.0,
+              1460.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              1960.0,
+              1460.0
+            ],
+            "end": [
+              1840.0,
+              1460.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          },
+          {
+            "type": "line",
+            "start": [
+              1840.0,
+              1460.0
+            ],
+            "end": [
+              1840.0,
+              1340.0
+            ],
+            "center": null,
+            "radius": null,
+            "subtract": false
+          }
+        ],
+        "entities": {
+          "line-0001": {
+            "id": "line-0001",
+            "type": "line",
+            "start": [
+              1840.0,
+              1340.0
+            ],
+            "end": [
+              1960.0,
+              1340.0
+            ]
+          },
+          "line-0002": {
+            "id": "line-0002",
+            "type": "line",
+            "start": [
+              1960.0,
+              1340.0
+            ],
+            "end": [
+              1960.0,
+              1460.0
+            ]
+          },
+          "line-0003": {
+            "id": "line-0003",
+            "type": "line",
+            "start": [
+              1960.0,
+              1460.0
+            ],
+            "end": [
+              1840.0,
+              1460.0
+            ]
+          },
+          "line-0004": {
+            "id": "line-0004",
+            "type": "line",
+            "start": [
+              1840.0,
+              1460.0
+            ],
+            "end": [
+              1840.0,
+              1340.0
+            ]
+          }
+        },
+        "profile_order": [
+          "line-0001",
+          "line-0002",
+          "line-0003",
+          "line-0004"
+        ],
+        "constraints": []
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": "sketch-0005",
+      "parent_id": null,
+      "tool_refs": [],
+      "depends_on": [],
+      "shape_id": "7e77da71-bcbd-42f1-849d-4218a5735665",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "feat-0008": {
+      "id": "feat-0008",
+      "name": "Extrude",
+      "operation": "extrude",
+      "parameters": {
+        "sketch_id": "sketch-0005",
+        "distance": 2600.0,
+        "both": false
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": "sketch-0005",
+      "parent_id": null,
+      "tool_refs": [],
+      "depends_on": [
+        "sketch-0005"
+      ],
+      "shape_id": "17782f01-faa3-4ae5-8819-48524dc5702c",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    },
+    "feat-0009": {
+      "id": "feat-0009",
+      "name": "Union 4",
+      "operation": "boolean_union",
+      "parameters": {
+        "shape_a_id": "feat-0007",
+        "shape_b_id": "feat-0008"
+      },
+      "typed_parameters": {},
+      "parameter_bindings": [],
+      "sketch_id": null,
+      "parent_id": "feat-0007",
+      "tool_refs": [
+        "feat-0008"
+      ],
+      "depends_on": [
+        "feat-0007",
+        "feat-0008"
+      ],
+      "shape_id": "d20d18b2-ce86-4d84-a10a-35e73081ecb1",
+      "status": "built",
+      "replay_shape_id": null,
+      "rebuild_error": null,
+      "suppressed": false,
+      "mate_id": null,
+      "is_assembly_mate": false
+    }
+  },
+  "root_id": "root",
+  "active_branch": "main",
+  "branch_snapshots": {
+    "main": {
+      "root": {
+        "id": "root",
+        "name": "Root",
+        "operation": "seed",
+        "parameters": {},
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": null,
+        "parent_id": null,
+        "tool_refs": [],
+        "depends_on": [],
+        "shape_id": null,
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "sketch-0001": {
+        "id": "sketch-0001",
+        "name": "Solid profile 0",
+        "operation": "create_sketch",
+        "parameters": {
+          "plane": "XY",
+          "origin": [
+            0,
+            0,
+            2600.0
+          ],
+          "segments": [
+            {
+              "type": "line",
+              "start": [
+                -2000.0,
+                -1500.0
+              ],
+              "end": [
+                2000.0,
+                -1500.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                2000.0,
+                -1500.0
+              ],
+              "end": [
+                2000.0,
+                1500.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                2000.0,
+                1500.0
+              ],
+              "end": [
+                -2000.0,
+                1500.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                -2000.0,
+                1500.0
+              ],
+              "end": [
+                -2000.0,
+                -1500.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            }
+          ],
+          "entities": {
+            "line-0001": {
+              "id": "line-0001",
+              "type": "line",
+              "start": [
+                -2000.0,
+                -1500.0
+              ],
+              "end": [
+                2000.0,
+                -1500.0
+              ]
+            },
+            "line-0002": {
+              "id": "line-0002",
+              "type": "line",
+              "start": [
+                2000.0,
+                -1500.0
+              ],
+              "end": [
+                2000.0,
+                1500.0
+              ]
+            },
+            "line-0003": {
+              "id": "line-0003",
+              "type": "line",
+              "start": [
+                2000.0,
+                1500.0
+              ],
+              "end": [
+                -2000.0,
+                1500.0
+              ]
+            },
+            "line-0004": {
+              "id": "line-0004",
+              "type": "line",
+              "start": [
+                -2000.0,
+                1500.0
+              ],
+              "end": [
+                -2000.0,
+                -1500.0
+              ]
+            }
+          },
+          "profile_order": [
+            "line-0001",
+            "line-0002",
+            "line-0003",
+            "line-0004"
+          ],
+          "constraints": []
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": "sketch-0001",
+        "parent_id": null,
+        "tool_refs": [],
+        "depends_on": [],
+        "shape_id": "7766f73f-6c6d-4511-b076-00fb4fd02682",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "feat-0001": {
+        "id": "feat-0001",
+        "name": "Extrude",
+        "operation": "extrude",
+        "parameters": {
+          "sketch_id": "sketch-0001",
+          "distance": 100.0,
+          "both": false
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": "sketch-0001",
+        "parent_id": null,
+        "tool_refs": [],
+        "depends_on": [
+          "sketch-0001"
+        ],
+        "shape_id": "76835479-c255-4e00-b27e-997331763d49",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "sketch-0002": {
+        "id": "sketch-0002",
+        "name": "Solid profile 1",
+        "operation": "create_sketch",
+        "parameters": {
+          "plane": "XY",
+          "origin": [
+            0,
+            0,
+            0.0
+          ],
+          "segments": [
+            {
+              "type": "line",
+              "start": [
+                -1960.0,
+                -1460.0
+              ],
+              "end": [
+                -1840.0,
+                -1460.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                -1840.0,
+                -1460.0
+              ],
+              "end": [
+                -1840.0,
+                -1340.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                -1840.0,
+                -1340.0
+              ],
+              "end": [
+                -1960.0,
+                -1340.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                -1960.0,
+                -1340.0
+              ],
+              "end": [
+                -1960.0,
+                -1460.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            }
+          ],
+          "entities": {
+            "line-0001": {
+              "id": "line-0001",
+              "type": "line",
+              "start": [
+                -1960.0,
+                -1460.0
+              ],
+              "end": [
+                -1840.0,
+                -1460.0
+              ]
+            },
+            "line-0002": {
+              "id": "line-0002",
+              "type": "line",
+              "start": [
+                -1840.0,
+                -1460.0
+              ],
+              "end": [
+                -1840.0,
+                -1340.0
+              ]
+            },
+            "line-0003": {
+              "id": "line-0003",
+              "type": "line",
+              "start": [
+                -1840.0,
+                -1340.0
+              ],
+              "end": [
+                -1960.0,
+                -1340.0
+              ]
+            },
+            "line-0004": {
+              "id": "line-0004",
+              "type": "line",
+              "start": [
+                -1960.0,
+                -1340.0
+              ],
+              "end": [
+                -1960.0,
+                -1460.0
+              ]
+            }
+          },
+          "profile_order": [
+            "line-0001",
+            "line-0002",
+            "line-0003",
+            "line-0004"
+          ],
+          "constraints": []
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": "sketch-0002",
+        "parent_id": null,
+        "tool_refs": [],
+        "depends_on": [],
+        "shape_id": "cfadc21d-ef63-4977-a507-f8b02640a4d6",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "feat-0002": {
+        "id": "feat-0002",
+        "name": "Extrude",
+        "operation": "extrude",
+        "parameters": {
+          "sketch_id": "sketch-0002",
+          "distance": 2600.0,
+          "both": false
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": "sketch-0002",
+        "parent_id": null,
+        "tool_refs": [],
+        "depends_on": [
+          "sketch-0002"
+        ],
+        "shape_id": "a65ef499-42cf-444d-a5b6-02fd0dc846b3",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "feat-0003": {
+        "id": "feat-0003",
+        "name": "Union 1",
+        "operation": "boolean_union",
+        "parameters": {
+          "shape_a_id": "feat-0001",
+          "shape_b_id": "feat-0002"
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": null,
+        "parent_id": "feat-0001",
+        "tool_refs": [
+          "feat-0002"
+        ],
+        "depends_on": [
+          "feat-0001",
+          "feat-0002"
+        ],
+        "shape_id": "d30f35b0-6eab-4f65-930f-1d2d4c512ca1",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "sketch-0003": {
+        "id": "sketch-0003",
+        "name": "Solid profile 2",
+        "operation": "create_sketch",
+        "parameters": {
+          "plane": "XY",
+          "origin": [
+            0,
+            0,
+            0.0
+          ],
+          "segments": [
+            {
+              "type": "line",
+              "start": [
+                -1960.0,
+                1340.0
+              ],
+              "end": [
+                -1840.0,
+                1340.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                -1840.0,
+                1340.0
+              ],
+              "end": [
+                -1840.0,
+                1460.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                -1840.0,
+                1460.0
+              ],
+              "end": [
+                -1960.0,
+                1460.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                -1960.0,
+                1460.0
+              ],
+              "end": [
+                -1960.0,
+                1340.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            }
+          ],
+          "entities": {
+            "line-0001": {
+              "id": "line-0001",
+              "type": "line",
+              "start": [
+                -1960.0,
+                1340.0
+              ],
+              "end": [
+                -1840.0,
+                1340.0
+              ]
+            },
+            "line-0002": {
+              "id": "line-0002",
+              "type": "line",
+              "start": [
+                -1840.0,
+                1340.0
+              ],
+              "end": [
+                -1840.0,
+                1460.0
+              ]
+            },
+            "line-0003": {
+              "id": "line-0003",
+              "type": "line",
+              "start": [
+                -1840.0,
+                1460.0
+              ],
+              "end": [
+                -1960.0,
+                1460.0
+              ]
+            },
+            "line-0004": {
+              "id": "line-0004",
+              "type": "line",
+              "start": [
+                -1960.0,
+                1460.0
+              ],
+              "end": [
+                -1960.0,
+                1340.0
+              ]
+            }
+          },
+          "profile_order": [
+            "line-0001",
+            "line-0002",
+            "line-0003",
+            "line-0004"
+          ],
+          "constraints": []
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": "sketch-0003",
+        "parent_id": null,
+        "tool_refs": [],
+        "depends_on": [],
+        "shape_id": "99b214b3-ab2c-4517-9f8d-85c7123ddc20",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "feat-0004": {
+        "id": "feat-0004",
+        "name": "Extrude",
+        "operation": "extrude",
+        "parameters": {
+          "sketch_id": "sketch-0003",
+          "distance": 2600.0,
+          "both": false
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": "sketch-0003",
+        "parent_id": null,
+        "tool_refs": [],
+        "depends_on": [
+          "sketch-0003"
+        ],
+        "shape_id": "ecf20f71-5ec2-4491-a002-43a23a5b8c0f",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "feat-0005": {
+        "id": "feat-0005",
+        "name": "Union 2",
+        "operation": "boolean_union",
+        "parameters": {
+          "shape_a_id": "feat-0003",
+          "shape_b_id": "feat-0004"
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": null,
+        "parent_id": "feat-0003",
+        "tool_refs": [
+          "feat-0004"
+        ],
+        "depends_on": [
+          "feat-0003",
+          "feat-0004"
+        ],
+        "shape_id": "392679a1-65d1-47ed-8c63-c95d7accd5f8",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "sketch-0004": {
+        "id": "sketch-0004",
+        "name": "Solid profile 3",
+        "operation": "create_sketch",
+        "parameters": {
+          "plane": "XY",
+          "origin": [
+            0,
+            0,
+            0.0
+          ],
+          "segments": [
+            {
+              "type": "line",
+              "start": [
+                1840.0,
+                -1460.0
+              ],
+              "end": [
+                1960.0,
+                -1460.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                1960.0,
+                -1460.0
+              ],
+              "end": [
+                1960.0,
+                -1340.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                1960.0,
+                -1340.0
+              ],
+              "end": [
+                1840.0,
+                -1340.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                1840.0,
+                -1340.0
+              ],
+              "end": [
+                1840.0,
+                -1460.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            }
+          ],
+          "entities": {
+            "line-0001": {
+              "id": "line-0001",
+              "type": "line",
+              "start": [
+                1840.0,
+                -1460.0
+              ],
+              "end": [
+                1960.0,
+                -1460.0
+              ]
+            },
+            "line-0002": {
+              "id": "line-0002",
+              "type": "line",
+              "start": [
+                1960.0,
+                -1460.0
+              ],
+              "end": [
+                1960.0,
+                -1340.0
+              ]
+            },
+            "line-0003": {
+              "id": "line-0003",
+              "type": "line",
+              "start": [
+                1960.0,
+                -1340.0
+              ],
+              "end": [
+                1840.0,
+                -1340.0
+              ]
+            },
+            "line-0004": {
+              "id": "line-0004",
+              "type": "line",
+              "start": [
+                1840.0,
+                -1340.0
+              ],
+              "end": [
+                1840.0,
+                -1460.0
+              ]
+            }
+          },
+          "profile_order": [
+            "line-0001",
+            "line-0002",
+            "line-0003",
+            "line-0004"
+          ],
+          "constraints": []
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": "sketch-0004",
+        "parent_id": null,
+        "tool_refs": [],
+        "depends_on": [],
+        "shape_id": "75889ace-ca8e-404b-841a-c71921624244",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "feat-0006": {
+        "id": "feat-0006",
+        "name": "Extrude",
+        "operation": "extrude",
+        "parameters": {
+          "sketch_id": "sketch-0004",
+          "distance": 2600.0,
+          "both": false
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": "sketch-0004",
+        "parent_id": null,
+        "tool_refs": [],
+        "depends_on": [
+          "sketch-0004"
+        ],
+        "shape_id": "d60072ad-e696-4e8c-8348-0e6c635a8110",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "feat-0007": {
+        "id": "feat-0007",
+        "name": "Union 3",
+        "operation": "boolean_union",
+        "parameters": {
+          "shape_a_id": "feat-0005",
+          "shape_b_id": "feat-0006"
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": null,
+        "parent_id": "feat-0005",
+        "tool_refs": [
+          "feat-0006"
+        ],
+        "depends_on": [
+          "feat-0005",
+          "feat-0006"
+        ],
+        "shape_id": "d50bf50c-b3ff-43cd-bbdb-2a498f9650e6",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "sketch-0005": {
+        "id": "sketch-0005",
+        "name": "Solid profile 4",
+        "operation": "create_sketch",
+        "parameters": {
+          "plane": "XY",
+          "origin": [
+            0,
+            0,
+            0.0
+          ],
+          "segments": [
+            {
+              "type": "line",
+              "start": [
+                1840.0,
+                1340.0
+              ],
+              "end": [
+                1960.0,
+                1340.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                1960.0,
+                1340.0
+              ],
+              "end": [
+                1960.0,
+                1460.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                1960.0,
+                1460.0
+              ],
+              "end": [
+                1840.0,
+                1460.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            },
+            {
+              "type": "line",
+              "start": [
+                1840.0,
+                1460.0
+              ],
+              "end": [
+                1840.0,
+                1340.0
+              ],
+              "center": null,
+              "radius": null,
+              "subtract": false
+            }
+          ],
+          "entities": {
+            "line-0001": {
+              "id": "line-0001",
+              "type": "line",
+              "start": [
+                1840.0,
+                1340.0
+              ],
+              "end": [
+                1960.0,
+                1340.0
+              ]
+            },
+            "line-0002": {
+              "id": "line-0002",
+              "type": "line",
+              "start": [
+                1960.0,
+                1340.0
+              ],
+              "end": [
+                1960.0,
+                1460.0
+              ]
+            },
+            "line-0003": {
+              "id": "line-0003",
+              "type": "line",
+              "start": [
+                1960.0,
+                1460.0
+              ],
+              "end": [
+                1840.0,
+                1460.0
+              ]
+            },
+            "line-0004": {
+              "id": "line-0004",
+              "type": "line",
+              "start": [
+                1840.0,
+                1460.0
+              ],
+              "end": [
+                1840.0,
+                1340.0
+              ]
+            }
+          },
+          "profile_order": [
+            "line-0001",
+            "line-0002",
+            "line-0003",
+            "line-0004"
+          ],
+          "constraints": []
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": "sketch-0005",
+        "parent_id": null,
+        "tool_refs": [],
+        "depends_on": [],
+        "shape_id": "7e77da71-bcbd-42f1-849d-4218a5735665",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "feat-0008": {
+        "id": "feat-0008",
+        "name": "Extrude",
+        "operation": "extrude",
+        "parameters": {
+          "sketch_id": "sketch-0005",
+          "distance": 2600.0,
+          "both": false
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": "sketch-0005",
+        "parent_id": null,
+        "tool_refs": [],
+        "depends_on": [
+          "sketch-0005"
+        ],
+        "shape_id": "17782f01-faa3-4ae5-8819-48524dc5702c",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      },
+      "feat-0009": {
+        "id": "feat-0009",
+        "name": "Union 4",
+        "operation": "boolean_union",
+        "parameters": {
+          "shape_a_id": "feat-0007",
+          "shape_b_id": "feat-0008"
+        },
+        "typed_parameters": {},
+        "parameter_bindings": [],
+        "sketch_id": null,
+        "parent_id": "feat-0007",
+        "tool_refs": [
+          "feat-0008"
+        ],
+        "depends_on": [
+          "feat-0007",
+          "feat-0008"
+        ],
+        "shape_id": "d20d18b2-ce86-4d84-a10a-35e73081ecb1",
+        "status": "built",
+        "replay_shape_id": null,
+        "rebuild_error": null,
+        "suppressed": false,
+        "mate_id": null,
+        "is_assembly_mate": false
+      }
+    }
+  },
+  "solver_cache": {},
+  "revision": 14,
+  "kernel_session_id": "9495b1d6-8d50-4ecb-9f9e-5ed017f7ce79"
+}

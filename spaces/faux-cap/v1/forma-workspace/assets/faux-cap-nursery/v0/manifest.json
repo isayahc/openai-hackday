@@ -1,0 +1,97 @@
+{
+  "asset": {
+    "asset_id": "faux-cap-nursery",
+    "version": 0
+  },
+  "base": null,
+  "coordinates": {
+    "handedness": "right",
+    "units": "mm",
+    "up_axis": "Z"
+  },
+  "diagnostics": [
+    "Native STEP geometry validated; no physical execution or structural-load verification is implied."
+  ],
+  "files": [
+    {
+      "bytes": 1734,
+      "path": "specification.json",
+      "sha256": "a28894430c9460b4da8aec62f465b3feb233d736e161df8d0c26c83c683193f6"
+    },
+    {
+      "bytes": 2920,
+      "path": "model.py",
+      "sha256": "06cd40beae8f43163a05721a7fa0abef308f1f5280ff44d6cec3e92eb3f92daf"
+    },
+    {
+      "bytes": 151039,
+      "path": "model.step",
+      "sha256": "002c7cc7a28e7cfe496dbee2fdce4795190e495872583b8922578fefeda0b0f4"
+    },
+    {
+      "bytes": 8484,
+      "path": "model.stl",
+      "sha256": "40350b14fe3f9da8c321ef8a5bae306293a81a989e435c172206ac912f05ff80"
+    },
+    {
+      "bytes": 55068,
+      "path": "model.tree.json",
+      "sha256": "ccc28a463660eb50f58e197c9528f25ceba6bc33696ad6e8d3c16689e5d7a0d6"
+    }
+  ],
+  "geometry": {
+    "authoritative": "model.step",
+    "bounds_max_xyz_mm": [
+      1500.0,
+      1100.0,
+      2250.0
+    ],
+    "bounds_min_xyz_mm": [
+      -1500.0,
+      -1100.0,
+      0.0
+    ],
+    "dimensions_xyz_mm": [
+      3000.0,
+      2200.0,
+      2250.0
+    ],
+    "feature_tree": "model.tree.json",
+    "preview": "model.stl",
+    "solid_count": 1,
+    "volume_mm3": 942800000.0000005
+  },
+  "provenance": {
+    "authoring_api": "forma_core.assets.local_authoring.author_solid_asset",
+    "formacad": "0.2.5",
+    "input_kind": "declarative",
+    "openforma": "0.4.5",
+    "request": {
+      "design_status": "concept-design",
+      "purpose": "Supported canopy and seedling workbench.",
+      "semantic_context": {
+        "addresses": [
+          "exposure",
+          "plant-establishment"
+        ],
+        "assumptions": [
+          "Shade is a geometric canopy; no optical or thermal performance assigned."
+        ],
+        "component_ids": [],
+        "id": "nursery",
+        "name": "Protected nursery",
+        "purpose": "Reserve a small shaded bench area for seedling establishment.",
+        "source_ids": [],
+        "status": "concept-design",
+        "unknowns": [
+          "Species and shade requirement",
+          "Anchoring",
+          "Nursery water demand"
+        ]
+      },
+      "space_id": "faux-cap-growing-space-v1",
+      "system_id": "nursery"
+    }
+  },
+  "schema_id": "forma.authored-asset/1"
+}

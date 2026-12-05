@@ -1,0 +1,80 @@
+{
+  "operations": [
+    {
+      "axis_labels": false,
+      "center": {
+        "x_mm": 0.0,
+        "y_mm": 0.0,
+        "z_mm": 2650.0
+      },
+      "operation": "add",
+      "shape": "box",
+      "size": {
+        "x_mm": 4000.0,
+        "y_mm": 3000.0,
+        "z_mm": 100.0
+      }
+    },
+    {
+      "axis_labels": false,
+      "center": {
+        "x_mm": -1900.0,
+        "y_mm": -1400.0,
+        "z_mm": 1300.0
+      },
+      "operation": "add",
+      "shape": "box",
+      "size": {
+        "x_mm": 120.0,
+        "y_mm": 120.0,
+        "z_mm": 2600.0
+      }
+    },
+    {
+      "axis_labels": false,
+      "center": {
+        "x_mm": -1900.0,
+        "y_mm": 1400.0,
+        "z_mm": 1300.0
+      },
+      "operation": "add",
+      "shape": "box",
+      "size": {
+        "x_mm": 120.0,
+        "y_mm": 120.0,
+        "z_mm": 2600.0
+      }
+    },
+    {
+      "axis_labels": false,
+      "center": {
+        "x_mm": 1900.0,
+        "y_mm": -1400.0,
+        "z_mm": 1300.0
+      },
+      "operation": "add",
+      "shape": "box",
+      "size": {
+        "x_mm": 120.0,
+        "y_mm": 120.0,
+        "z_mm": 2600.0
+      }
+    },
+    {
+      "axis_labels": false,
+      "center": {
+        "x_mm": 1900.0,
+        "y_mm": 1400.0,
+        "z_mm": 1300.0
+      },
+      "operation": "add",
+      "shape": "box",
+      "size": {
+        "x_mm": 120.0,
+        "y_mm": 120.0,
+        "z_mm": 2600.0
+      }
+    }
+  ],
+  "schema_id": "forma.solid-asset/1"
+}

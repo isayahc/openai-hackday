@@ -1,0 +1,122 @@
+{
+  "asset": {
+    "asset_id": "faux-cap-bed-frame",
+    "version": 1
+  },
+  "base": {
+    "asset_id": "faux-cap-bed-frame",
+    "version": 0
+  },
+  "coordinates": {
+    "handedness": "right",
+    "units": "mm",
+    "up_axis": "Z"
+  },
+  "diagnostics": [
+    "Native STEP geometry validated; no physical execution or structural-load verification is implied."
+  ],
+  "files": [
+    {
+      "bytes": 611,
+      "path": "specification.json",
+      "sha256": "62d0fd5717affd87082b85f395ca8b51d27ab8a071a46c3cac1c72c413d31390"
+    },
+    {
+      "bytes": 2213,
+      "path": "model.py",
+      "sha256": "9ddad42fda330319b3752b26c1c4544a82f18383c953421635c0a4dd70edada6"
+    },
+    {
+      "bytes": 30274,
+      "path": "model.step",
+      "sha256": "6730471a9b5365ab4acff652b9f5d400f0bd38a7a1a71ef9143c6912df8fd0f3"
+    },
+    {
+      "bytes": 1484,
+      "path": "model.stl",
+      "sha256": "4ee405567fe9921913ea8432cd35ec741b58e04005fb87abb06d5352c35e2b7c"
+    },
+    {
+      "bytes": 18151,
+      "path": "model.tree.json",
+      "sha256": "5fe6b2e259bd1d8de087d4d5c30dee149358eda4f154dfe24de4a584db2aaa50"
+    }
+  ],
+  "geometry": {
+    "authoritative": "model.step",
+    "bounds_max_xyz_mm": [
+      600.0,
+      2000.0,
+      300.0
+    ],
+    "bounds_min_xyz_mm": [
+      -600.0,
+      -2000.0,
+      0.0
+    ],
+    "dimensions_xyz_mm": [
+      1200.0,
+      4000.0,
+      300.0
+    ],
+    "feature_tree": "model.tree.json",
+    "preview": "model.stl",
+    "solid_count": 1,
+    "volume_mm3": 195899999.99999994
+  },
+  "provenance": {
+    "authoring_api": "forma_core.assets.local_authoring.author_solid_asset",
+    "formacad": "0.2.5",
+    "input_kind": "declarative",
+    "openforma": "0.4.5",
+    "request": {
+      "design_status": "concept-design",
+      "purpose": "Open-bottom bed border; roots and drainage meet the site soil.",
+      "semantic_context": {
+        "addresses": [
+          "soil-uncertainty",
+          "water-scarcity"
+        ],
+        "assumptions": [
+          "Six 1.2 by 4 metre outer bed footprints; inner growing area is smaller.",
+          "Soil blocks represent a proposed growing medium, not tested soil."
+        ],
+        "component_ids": [
+          "bed-1-1",
+          "bed-1-1-medium",
+          "bed-1-2",
+          "bed-1-2-medium",
+          "bed-2-1",
+          "bed-2-1-medium",
+          "bed-2-2",
+          "bed-2-2-medium",
+          "bed-3-1",
+          "bed-3-1-medium",
+          "bed-3-2",
+          "bed-3-2-medium"
+        ],
+        "id": "growing",
+        "metrics": {
+          "bed_count": 6,
+          "inner_growing_area_m2": 25.74,
+          "outer_bed_area_m2": 28.8
+        },
+        "name": "Managed growing beds",
+        "purpose": "Reserve accessible modular growing areas with defined soil and irrigation interfaces.",
+        "source_ids": [
+          "androy"
+        ],
+        "status": "concept-design",
+        "unknowns": [
+          "Soil chemistry and texture",
+          "Crop choice and yield",
+          "Amendment supply",
+          "Water requirement"
+        ]
+      },
+      "space_id": "faux-cap-growing-space-v1",
+      "system_id": "growing"
+    }
+  },
+  "schema_id": "forma.authored-asset/1"
+}

@@ -4,7 +4,7 @@ Explore a place. Understand its constraints. Use Forma to design systems that he
 
 An OpenAI Hackday project at NYU connecting location-based research with the design of physical spaces. The main interface is a globe. Each case study opens into a Forma environment where users can inspect, develop, and compare systems suited to local conditions.
 
-**Status:** Project definition and initial README. The workflows below describe the intended build, not completed capabilities.
+**Status:** The first [Forma space](spaces/faux-cap/v1/README.md) is authored and validated: native CAD, a Rust scene, and attached space/system semantics. The broader globe workflow and performance simulations remain planned.
 
 ## Why I am building this
 

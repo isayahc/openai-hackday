@@ -1,0 +1,558 @@
+{
+  "schema_id": "openai-hackday.case-study-semantics/1",
+  "space_id": "faux-cap-growing-space-v1",
+  "design_version": 1,
+  "title": "Faux Cap \u2014 protected growing space v1",
+  "purpose": "Investigate physical systems for food production under drought, wind and sand constraints.",
+  "site": {
+    "name": "Faux Cap, Androy, Madagascar",
+    "latitude": -25.55,
+    "longitude": 45.533,
+    "status": "hypothetical-unsurveyed-plot",
+    "plot_dimensions_m": [
+      20,
+      20
+    ],
+    "north_scene_direction": [
+      0,
+      0,
+      -1
+    ],
+    "east_scene_direction": [
+      1,
+      0,
+      0
+    ]
+  },
+  "evidence_date": "2026-12-05",
+  "research_document": "../../../docs/case-study/README.md",
+  "sources": {
+    "wfp": "https://www.wfp.org/stories/dune-fixing-madagascar-line-sand-extreme-weather",
+    "androy": "https://www.pnae.mg/tbe/region-androy.html",
+    "nasa": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,RH2M,WS10M,PRECTOTCORR&community=AG&longitude=45.533&latitude=-25.55&format=JSON"
+  },
+  "climate": {
+    "period": "2001-2025",
+    "spatial_scope": "NASA POWER grid near query point, not site measurement",
+    "mean_temperature_c": 23.86,
+    "mean_rh_percent": 75.57,
+    "mean_wind_10m_m_s": 6.71,
+    "rainfall": {
+      "status": "unresolved-conflict",
+      "regional_context_mm_year": 400,
+      "gridded_approx_mm_year": 945,
+      "approved_for_sizing": false
+    }
+  },
+  "issues": [
+    "water-scarcity",
+    "wind-exposure",
+    "moving-sand",
+    "soil-uncertainty"
+  ],
+  "unknowns": [
+    "Plot soil and groundwater quality",
+    "Pollution",
+    "Dependable water supply",
+    "Current wind extremes"
+  ],
+  "simulation_claims": {
+    "native_cad": true,
+    "hydraulics": false,
+    "crop_growth": false,
+    "wind_flow": false,
+    "structural_loads": false
+  },
+  "systems": {
+    "water": {
+      "name": "Water collection, storage and distribution",
+      "purpose": "Buffer available supply and route water to growing beds.",
+      "addresses": [
+        "water-scarcity"
+      ],
+      "unknowns": [
+        "Reliable refill source",
+        "Rainfall normal: regional 400 versus gridded approximately 945 mm/year",
+        "Irrigation pressure and flow",
+        "Water quality",
+        "Roof drainage details"
+      ],
+      "assumptions": [
+        "2000 L usable storage is a demonstration choice, not a sizing result.",
+        "Pipes depict routes; no hydraulic simulation is claimed."
+      ],
+      "metrics": {
+        "usable_storage_l": 2000,
+        "catchment_plan_area_m2": 12
+      },
+      "source_ids": [
+        "androy",
+        "nasa"
+      ],
+      "id": "water",
+      "status": "concept-design",
+      "component_ids": [
+        "tank-foundation",
+        "water-tank",
+        "catchment-roof-and-posts",
+        "distribution-header",
+        "tank-feed-route",
+        "irrigation-column-1",
+        "irrigation-column-2",
+        "irrigation-column-3"
+      ]
+    },
+    "protection": {
+      "name": "Wind and sand protection",
+      "purpose": "Provide permeable barriers on assumed exposed east and south edges.",
+      "addresses": [
+        "wind-exposure",
+        "moving-sand"
+      ],
+      "unknowns": [
+        "Site wind rose",
+        "Design gust",
+        "Foundations and structural loads",
+        "Actual shelter effectiveness"
+      ],
+      "assumptions": [
+        "Southeast exposure is a provisional orientation.",
+        "Barrier slats are spaced with approximately 50% infill openness; posts and rails reduce total openness."
+      ],
+      "source_ids": [
+        "wfp",
+        "androy"
+      ],
+      "id": "protection",
+      "status": "concept-design",
+      "component_ids": [
+        "south-windbreak-1",
+        "east-windbreak-1",
+        "south-windbreak-2",
+        "east-windbreak-2",
+        "south-windbreak-3",
+        "east-windbreak-3",
+        "south-windbreak-4",
+        "east-windbreak-4",
+        "south-windbreak-5",
+        "east-windbreak-5",
+        "south-windbreak-6",
+        "east-windbreak-6"
+      ]
+    },
+    "growing": {
+      "name": "Managed growing beds",
+      "purpose": "Reserve accessible modular growing areas with defined soil and irrigation interfaces.",
+      "addresses": [
+        "soil-uncertainty",
+        "water-scarcity"
+      ],
+      "unknowns": [
+        "Soil chemistry and texture",
+        "Crop choice and yield",
+        "Amendment supply",
+        "Water requirement"
+      ],
+      "assumptions": [
+        "Six 1.2 by 4 metre outer bed footprints; inner growing area is smaller.",
+        "Soil blocks represent a proposed growing medium, not tested soil."
+      ],
+      "metrics": {
+        "bed_count": 6,
+        "outer_bed_area_m2": 28.8,
+        "inner_growing_area_m2": 25.74
+      },
+      "source_ids": [
+        "androy"
+      ],
+      "id": "growing",
+      "status": "concept-design",
+      "component_ids": [
+        "bed-1-1",
+        "bed-1-1-medium",
+        "bed-1-2",
+        "bed-1-2-medium",
+        "bed-2-1",
+        "bed-2-1-medium",
+        "bed-2-2",
+        "bed-2-2-medium",
+        "bed-3-1",
+        "bed-3-1-medium",
+        "bed-3-2",
+        "bed-3-2-medium"
+      ]
+    },
+    "nursery": {
+      "name": "Protected nursery",
+      "purpose": "Reserve a small shaded bench area for seedling establishment.",
+      "addresses": [
+        "exposure",
+        "plant-establishment"
+      ],
+      "unknowns": [
+        "Species and shade requirement",
+        "Anchoring",
+        "Nursery water demand"
+      ],
+      "assumptions": [
+        "Shade is a geometric canopy; no optical or thermal performance assigned."
+      ],
+      "source_ids": [],
+      "id": "nursery",
+      "status": "concept-design",
+      "component_ids": [
+        "nursery-bench-and-canopy"
+      ]
+    },
+    "access": {
+      "name": "Access and maintenance",
+      "purpose": "Keep a north entrance and central service corridor available.",
+      "addresses": [
+        "maintenance-access"
+      ],
+      "unknowns": [
+        "Local accessibility requirements",
+        "Turning and delivery needs"
+      ],
+      "assumptions": [
+        "Planning regions do not create physical surfaces."
+      ],
+      "source_ids": [],
+      "id": "access",
+      "status": "concept-design",
+      "component_ids": [
+        "site-boundary",
+        "service-corridor",
+        "north-entry"
+      ]
+    }
+  },
+  "components": {
+    "tank-foundation": {
+      "system_id": "water",
+      "asset_id": "faux-cap-tank-pad",
+      "asset_version": 0,
+      "purpose": "tank-pad",
+      "status": "concept-design"
+    },
+    "water-tank": {
+      "system_id": "water",
+      "asset_id": "faux-cap-storage-tank",
+      "asset_version": 0,
+      "purpose": "storage-tank",
+      "status": "concept-design"
+    },
+    "catchment-roof-and-posts": {
+      "system_id": "water",
+      "asset_id": "faux-cap-catchment-shelter",
+      "asset_version": 0,
+      "purpose": "catchment-shelter",
+      "status": "concept-design"
+    },
+    "nursery-bench-and-canopy": {
+      "system_id": "nursery",
+      "asset_id": "faux-cap-nursery",
+      "asset_version": 0,
+      "purpose": "nursery",
+      "status": "concept-design"
+    },
+    "distribution-header": {
+      "system_id": "water",
+      "asset_id": "faux-cap-irrigation-header",
+      "asset_version": 0,
+      "purpose": "irrigation-header",
+      "status": "concept-design"
+    },
+    "tank-feed-route": {
+      "system_id": "water",
+      "asset_id": "faux-cap-tank-feed",
+      "asset_version": 0,
+      "purpose": "tank-feed",
+      "status": "concept-design"
+    },
+    "irrigation-column-1": {
+      "system_id": "water",
+      "asset_id": "faux-cap-irrigation-lateral",
+      "asset_version": 0,
+      "purpose": "irrigation-lateral",
+      "status": "concept-design"
+    },
+    "bed-1-1": {
+      "system_id": "growing",
+      "asset_id": "faux-cap-bed-frame",
+      "asset_version": 1,
+      "purpose": "bed-frame",
+      "status": "concept-design"
+    },
+    "bed-1-1-medium": {
+      "system_id": "growing",
+      "asset_id": "faux-cap-growing-medium",
+      "asset_version": 1,
+      "purpose": "growing-medium",
+      "status": "concept-design",
+      "supported_by": "site-ground"
+    },
+    "bed-1-2": {
+      "system_id": "growing",
+      "asset_id": "faux-cap-bed-frame",
+      "asset_version": 1,
+      "purpose": "bed-frame",
+      "status": "concept-design"
+    },
+    "bed-1-2-medium": {
+      "system_id": "growing",
+      "asset_id": "faux-cap-growing-medium",
+      "asset_version": 1,
+      "purpose": "growing-medium",
+      "status": "concept-design",
+      "supported_by": "site-ground"
+    },
+    "irrigation-column-2": {
+      "system_id": "water",
+      "asset_id": "faux-cap-irrigation-lateral",
+      "asset_version": 0,
+      "purpose": "irrigation-lateral",
+      "status": "concept-design"
+    },
+    "bed-2-1": {
+      "system_id": "growing",
+      "asset_id": "faux-cap-bed-frame",
+      "asset_version": 1,
+      "purpose": "bed-frame",
+      "status": "concept-design"
+    },
+    "bed-2-1-medium": {
+      "system_id": "growing",
+      "asset_id": "faux-cap-growing-medium",
+      "asset_version": 1,
+      "purpose": "growing-medium",
+      "status": "concept-design",
+      "supported_by": "site-ground"
+    },
+    "bed-2-2": {
+      "system_id": "growing",
+      "asset_id": "faux-cap-bed-frame",
+      "asset_version": 1,
+      "purpose": "bed-frame",
+      "status": "concept-design"
+    },
+    "bed-2-2-medium": {
+      "system_id": "growing",
+      "asset_id": "faux-cap-growing-medium",
+      "asset_version": 1,
+      "purpose": "growing-medium",
+      "status": "concept-design",
+      "supported_by": "site-ground"
+    },
+    "irrigation-column-3": {
+      "system_id": "water",
+      "asset_id": "faux-cap-irrigation-lateral",
+      "asset_version": 0,
+      "purpose": "irrigation-lateral",
+      "status": "concept-design"
+    },
+    "bed-3-1": {
+      "system_id": "growing",
+      "asset_id": "faux-cap-bed-frame",
+      "asset_version": 1,
+      "purpose": "bed-frame",
+      "status": "concept-design"
+    },
+    "bed-3-1-medium": {
+      "system_id": "growing",
+      "asset_id": "faux-cap-growing-medium",
+      "asset_version": 1,
+      "purpose": "growing-medium",
+      "status": "concept-design",
+      "supported_by": "site-ground"
+    },
+    "bed-3-2": {
+      "system_id": "growing",
+      "asset_id": "faux-cap-bed-frame",
+      "asset_version": 1,
+      "purpose": "bed-frame",
+      "status": "concept-design"
+    },
+    "bed-3-2-medium": {
+      "system_id": "growing",
+      "asset_id": "faux-cap-growing-medium",
+      "asset_version": 1,
+      "purpose": "growing-medium",
+      "status": "concept-design",
+      "supported_by": "site-ground"
+    },
+    "south-windbreak-1": {
+      "system_id": "protection",
+      "asset_id": "faux-cap-windbreak",
+      "asset_version": 0,
+      "purpose": "windbreak",
+      "status": "concept-design"
+    },
+    "east-windbreak-1": {
+      "system_id": "protection",
+      "asset_id": "faux-cap-windbreak",
+      "asset_version": 0,
+      "purpose": "windbreak",
+      "status": "concept-design"
+    },
+    "south-windbreak-2": {
+      "system_id": "protection",
+      "asset_id": "faux-cap-windbreak",
+      "asset_version": 0,
+      "purpose": "windbreak",
+      "status": "concept-design"
+    },
+    "east-windbreak-2": {
+      "system_id": "protection",
+      "asset_id": "faux-cap-windbreak",
+      "asset_version": 0,
+      "purpose": "windbreak",
+      "status": "concept-design"
+    },
+    "south-windbreak-3": {
+      "system_id": "protection",
+      "asset_id": "faux-cap-windbreak",
+      "asset_version": 0,
+      "purpose": "windbreak",
+      "status": "concept-design"
+    },
+    "east-windbreak-3": {
+      "system_id": "protection",
+      "asset_id": "faux-cap-windbreak",
+      "asset_version": 0,
+      "purpose": "windbreak",
+      "status": "concept-design"
+    },
+    "south-windbreak-4": {
+      "system_id": "protection",
+      "asset_id": "faux-cap-windbreak",
+      "asset_version": 0,
+      "purpose": "windbreak",
+      "status": "concept-design"
+    },
+    "east-windbreak-4": {
+      "system_id": "protection",
+      "asset_id": "faux-cap-windbreak",
+      "asset_version": 0,
+      "purpose": "windbreak",
+      "status": "concept-design"
+    },
+    "south-windbreak-5": {
+      "system_id": "protection",
+      "asset_id": "faux-cap-windbreak",
+      "asset_version": 0,
+      "purpose": "windbreak",
+      "status": "concept-design"
+    },
+    "east-windbreak-5": {
+      "system_id": "protection",
+      "asset_id": "faux-cap-windbreak",
+      "asset_version": 0,
+      "purpose": "windbreak",
+      "status": "concept-design"
+    },
+    "south-windbreak-6": {
+      "system_id": "protection",
+      "asset_id": "faux-cap-windbreak",
+      "asset_version": 0,
+      "purpose": "windbreak",
+      "status": "concept-design"
+    },
+    "east-windbreak-6": {
+      "system_id": "protection",
+      "asset_id": "faux-cap-windbreak",
+      "asset_version": 0,
+      "purpose": "windbreak",
+      "status": "concept-design"
+    },
+    "site-boundary": {
+      "system_id": "access",
+      "purpose": "Hypothetical 20 \u00d7 20 m plot",
+      "entity_kind": "planning-region"
+    },
+    "service-corridor": {
+      "system_id": "access",
+      "purpose": "Clear north-to-south service corridor",
+      "entity_kind": "planning-region"
+    },
+    "north-entry": {
+      "system_id": "access",
+      "purpose": "North entrance and deliveries",
+      "entity_kind": "planning-region"
+    }
+  },
+  "connections": [
+    {
+      "from": "irrigation-column-1",
+      "to": "bed-1-1",
+      "kind": "planned-irrigation",
+      "status": "route-only-not-flow-validated"
+    },
+    {
+      "from": "irrigation-column-1",
+      "to": "bed-1-2",
+      "kind": "planned-irrigation",
+      "status": "route-only-not-flow-validated"
+    },
+    {
+      "from": "irrigation-column-2",
+      "to": "bed-2-1",
+      "kind": "planned-irrigation",
+      "status": "route-only-not-flow-validated"
+    },
+    {
+      "from": "irrigation-column-2",
+      "to": "bed-2-2",
+      "kind": "planned-irrigation",
+      "status": "route-only-not-flow-validated"
+    },
+    {
+      "from": "irrigation-column-3",
+      "to": "bed-3-1",
+      "kind": "planned-irrigation",
+      "status": "route-only-not-flow-validated"
+    },
+    {
+      "from": "irrigation-column-3",
+      "to": "bed-3-2",
+      "kind": "planned-irrigation",
+      "status": "route-only-not-flow-validated"
+    },
+    {
+      "from": "catchment-roof-and-posts",
+      "to": "water-tank",
+      "kind": "proposed-rain-collection",
+      "status": "gutter-and-downpipe-not-yet-modeled"
+    },
+    {
+      "from": "water-tank",
+      "to": "tank-feed-route",
+      "kind": "planned-supply",
+      "status": "fittings-not-yet-modeled"
+    },
+    {
+      "from": "tank-feed-route",
+      "to": "distribution-header",
+      "kind": "planned-distribution",
+      "status": "route-only-not-flow-validated"
+    },
+    {
+      "from": "distribution-header",
+      "to": "irrigation-column-1",
+      "kind": "planned-distribution",
+      "status": "route-only-not-flow-validated"
+    },
+    {
+      "from": "distribution-header",
+      "to": "irrigation-column-2",
+      "kind": "planned-distribution",
+      "status": "route-only-not-flow-validated"
+    },
+    {
+      "from": "distribution-header",
+      "to": "irrigation-column-3",
+      "kind": "planned-distribution",
+      "status": "route-only-not-flow-validated"
+    }
+  ]
+}

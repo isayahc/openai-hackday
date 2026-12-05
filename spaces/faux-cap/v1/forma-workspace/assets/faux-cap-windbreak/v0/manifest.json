@@ -1,0 +1,102 @@
+{
+  "asset": {
+    "asset_id": "faux-cap-windbreak",
+    "version": 0
+  },
+  "base": null,
+  "coordinates": {
+    "handedness": "right",
+    "units": "mm",
+    "up_axis": "Z"
+  },
+  "diagnostics": [
+    "Native STEP geometry validated; no physical execution or structural-load verification is implied."
+  ],
+  "files": [
+    {
+      "bytes": 5024,
+      "path": "specification.json",
+      "sha256": "9f024d825aec3767acbd761c87dc3ad13b7add2018ea94996b35385ad6bf2505"
+    },
+    {
+      "bytes": 4962,
+      "path": "model.py",
+      "sha256": "eb79dc8b171cf75f4f75289f8f0c03f575e43ebb4d23643d271b1a475460ccf0"
+    },
+    {
+      "bytes": 732758,
+      "path": "model.step",
+      "sha256": "bddebc99305eeddeae1e10bb8c4e1810affb22b18b829e48e9a0a276a5f66bdd"
+    },
+    {
+      "bytes": 41284,
+      "path": "model.stl",
+      "sha256": "57927c438f0fc456688c0681fd4be22bf20a458d80dfc1e5c25880463b040b40"
+    },
+    {
+      "bytes": 164432,
+      "path": "model.tree.json",
+      "sha256": "9b93d8635350810b0b86b39b90e699e63faf25d29f3e53693da63bf9e961eb59"
+    }
+  ],
+  "geometry": {
+    "authoritative": "model.step",
+    "bounds_max_xyz_mm": [
+      1500.0,
+      50.0,
+      2000.0
+    ],
+    "bounds_min_xyz_mm": [
+      -1500.0,
+      -50.0,
+      0.0
+    ],
+    "dimensions_xyz_mm": [
+      3000.0,
+      100.0,
+      2000.0
+    ],
+    "feature_tree": "model.tree.json",
+    "preview": "model.stl",
+    "solid_count": 1,
+    "volume_mm3": 196799999.99999997
+  },
+  "provenance": {
+    "authoring_api": "forma_core.assets.local_authoring.author_solid_asset",
+    "formacad": "0.2.5",
+    "input_kind": "declarative",
+    "openforma": "0.4.5",
+    "request": {
+      "design_status": "concept-design",
+      "purpose": "Permeable slatted windbreak; foundations not designed.",
+      "semantic_context": {
+        "addresses": [
+          "wind-exposure",
+          "moving-sand"
+        ],
+        "assumptions": [
+          "Southeast exposure is a provisional orientation.",
+          "Barrier slats are spaced with approximately 50% infill openness; posts and rails reduce total openness."
+        ],
+        "component_ids": [],
+        "id": "protection",
+        "name": "Wind and sand protection",
+        "purpose": "Provide permeable barriers on assumed exposed east and south edges.",
+        "source_ids": [
+          "wfp",
+          "androy"
+        ],
+        "status": "concept-design",
+        "unknowns": [
+          "Site wind rose",
+          "Design gust",
+          "Foundations and structural loads",
+          "Actual shelter effectiveness"
+        ]
+      },
+      "space_id": "faux-cap-growing-space-v1",
+      "system_id": "protection"
+    }
+  },
+  "schema_id": "forma.authored-asset/1"
+}
