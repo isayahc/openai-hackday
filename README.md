@@ -6,6 +6,24 @@ An OpenAI Hackday project at NYU connecting location-based research with the des
 
 **Status:** The first [Forma space](spaces/faux-cap/v1/README.md) is authored and validated: native CAD, a Rust scene, and attached space/system semantics. The broader globe workflow and performance simulations remain planned.
 
+## Table of contents
+
+- [Installation](#installation)
+- [Why I am building this](#why-i-am-building-this)
+- [The experience](#the-experience)
+- [First case study: Faux Cap, southern Madagascar](#first-case-study-faux-cap-southern-madagascar)
+- [Hackday scope](#hackday-scope)
+- [Role of Forma and AI](#role-of-forma-and-ai)
+- [Evidence and evaluation principles](#evidence-and-evaluation-principles)
+- [Beyond the first case study](#beyond-the-first-case-study)
+- [Sources](#sources)
+- [Climate research](docs/case-study/README.md)
+- [Forma space v1, semantics, and preview](spaces/faux-cap/v1/README.md)
+
+## Installation
+
+Follow the [installation and local viewing guide](docs/installation.md) for prerequisites, pinned dependencies, service startup, scene loading, the colored viewer, and restart instructions. Linux/WSL2 commands are provided. The current runnable experience is the Forma space; the globe interface is still planned.
+
 ## Why I am building this
 
 I came to this hackday interested in the connection between poverty, food access, and sustainability. I want to explore places where drought, difficult soil conditions, extreme climate, or pollution constrain food production, and ask what practical systems could help.
