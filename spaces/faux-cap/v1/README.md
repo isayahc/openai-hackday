@@ -52,7 +52,7 @@ The existing viewer renders the geometry but does not yet display this project-s
 
 ## Open the scene
 
-Use the existing FormaRust service and Python client. Verified core commit: `76853b609bf5dbde7425d4a055f84cfc3e32b6b6`. The OpenForma authoring installation used commit `803b17c44053a99907ff77872208942d2ad5bbc4` with formacad 0.2.5.
+Use the existing FormaRust service and Python client. Verified core commit: `981f7fa4a02f8faeac1b64bbf5e85acc7163caed`. The OpenForma authoring installation used commit `803b17c44053a99907ff77872208942d2ad5bbc4` with formacad 0.2.5.
 
 From the repository root, validate with a built `forma-service`:
 
@@ -86,3 +86,7 @@ Loading is create-only. For a previously saved scene, use `client.open_saved(sce
 This is inspectable native CAD and a semantic design, not a functioning irrigation simulation or construction-ready installation. The tank has no detailed fittings; the roof has no designed drainage slope, gutter, or downpipe. Pipe solids show proposed routes, not specified bores, emitters, pressure, or flow. Windbreak footings and nursery anchoring are not engineered. Growing-medium properties and crops remain unspecified. Native geometry validity does not prove structural safety, physical performance, or agricultural yield.
 
 Next: resolve the water source and rainfall series; design the collection fittings and hydraulic circuit; establish soil and crop requirements; then evaluate the system using supported models.
+
+## Color preview update
+
+The preview uses OpenIndustries main commit `0ce1e31` (merged PR #155) and FormaRust PR #45 commit `981f7fa`. The native service must support `assets[].color_rgb`. Colors are stored in the scene as linear RGB, with an sRGB hex palette in the semantic appearance record. Soil is brown, beds and windbreaks are timber-toned, the water tank is blue, the catchment shelter is ochre, and the nursery is green. These are illustrative appearance choices, not verified material specifications. Geometry and placement are unchanged.

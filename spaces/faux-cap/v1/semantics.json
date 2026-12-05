@@ -554,5 +554,23 @@
       "kind": "planned-distribution",
       "status": "route-only-not-flow-validated"
     }
-  ]
+  ],
+  "appearance": {
+    "purpose": "Illustrative material and system identification; colors do not establish actual material specifications.",
+    "palette_srgb_hex": {
+      "bed-frame": "#b98550",
+      "growing-medium": "#60402b",
+      "tank-pad": "#a7acaf",
+      "storage-tank": "#268ac0",
+      "catchment-shelter": "#e3b94e",
+      "windbreak": "#9a713c",
+      "nursery": "#3a8969",
+      "irrigation-header": "#263d4b",
+      "irrigation-lateral": "#263d4b",
+      "tank-feed": "#268ac0"
+    },
+    "scene_asset_encoding": "linear RGB",
+    "required_viewer": "OpenIndustries PR #155 (merged)",
+    "required_native_contract": "FormaRust PR #45"
+  }
 }
